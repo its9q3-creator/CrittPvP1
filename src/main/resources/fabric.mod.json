@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "crittpvp",
+  "version": "${version}",
+  "name": "CrittPvP",
+  "description": "PvP helper with click delay, aim strength and hitbox expand.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/crittpvp/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.fakefps.ClickerMod"]
+  },
+  "mixins": [
+    { "config": "clickl.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
