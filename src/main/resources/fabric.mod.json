@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "crittpvp",
+  "version": "${version}",
+  "name": "CrittPvP",
+  "description": "PvP mod.",
+  "authors": ["Atets"],
+  "license": "MIT",
+  "icon": "assets/crittpvp/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.fakefps.ClickerMod",
+      "com.fakefps.ItemSwapMod"
+    ]
+  },
+  "mixins": [
+    { "config": "clickl.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
